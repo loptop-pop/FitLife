@@ -1,8 +1,8 @@
 # Проект FitLife - MVP версия 1.0
 import sys
 
-
 sys.stdout.reconfigure(encoding="utf-8")
+
 WATER_PER_KG = 30
 ML_TO_L = 1000
 HELLO_PRINT = 65
@@ -18,7 +18,7 @@ user_name = input(" Введите имя: ")
 user_age = int(input(" Возраст: "))
 # ввод веса и роста
 user_weight = float(input(" Укажите ваш вес (в кг): "))
-user_heigth = float(input(" Укажите вас рост (в метрах, например 1.75): "))
+user_heigth = float(input(" Укажите ваш рост (в метрах, например 1.75): "))
 # расчет индекса массы тела
 bmi = user_weight / (user_heigth ** 2)
 bmi = round(bmi, 1)
